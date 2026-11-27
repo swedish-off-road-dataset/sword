@@ -35,11 +35,12 @@ You are free to share and adapt the dataset, provided that appropriate attributi
 If you use the SWORD dataset, please cite:
 
 ```tex
-@inproceedings{ErikssonWiman2026SWORD,
+@INPROCEEDINGS{ErikssonWiman2026SWORD,
   author    = {Eriksson, Ossian and Wiman, David},
   title     = {Online Class-Aware Bayesian Terrain Parameter Estimation for Off-Road Vehicles},
   booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
   year      = {2026},
-  note      = {Accepted for publication},
+  pages     = {14115-14122},
+  doi       = {10.1109/IROS61738.2026.11776847},
 }
 ```
